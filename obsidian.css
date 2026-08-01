@@ -173,11 +173,11 @@ body:not(.is-grabbing) .nav-folder-title:hover {
 /* ---CALLOUT---  */
 
 .callout {
-	--callout-color: 254, 197, 9;
+	--callout-color: rgb(254, 197, 9);
 }
 
 .callout.is-collapsible {
-	--callout-color: 102, 44, 165;
+	--callout-color: rgb(102, 44, 165);
 }
 
 /* ---GRAPH---  */
